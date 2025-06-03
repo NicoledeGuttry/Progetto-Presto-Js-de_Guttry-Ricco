@@ -58,7 +58,21 @@ h3 {
 .text-darkC{
     color: var(--darkC);
 }
-/* navbar */
-.wrapperTitolo{
-    height: 50vh;
+/* Navbar */
+nav{
+    position: fixed;
+
 }
+
+
+
+/* header*/
+.wrapperTitolo{
+    height: 100vh;
+    background: linear-gradient(rgba(87, 154, 242, 0.403),rgba(242, 236, 153, 0.71)), url(./media/pixel-art-7280249_1280-removebg-preview.png);
+    background-size: contain; 
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
