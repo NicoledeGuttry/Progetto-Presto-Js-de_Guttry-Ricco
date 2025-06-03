@@ -76,3 +76,8 @@ nav{
 }
 
 
+/* section */
+
+.fontNumbers{
+    color: var(--main);
+}
