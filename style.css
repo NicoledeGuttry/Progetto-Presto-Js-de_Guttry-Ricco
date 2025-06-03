@@ -1,0 +1,56 @@
+/* scelta font */
+
+* {
+    font-family: "Alumni Sans SC", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Nothing You Could Do", cursive;
+}
+
+/* palette colori */
+
+:root{
+    --main : #579AF2;
+    --secondaryC :#F26457;
+    --accentC :#F2EC99;
+    --thirdC :#1741BF;
+    --darkC :#0A1E59;
+}
+
+
+/* palette bg */
+.bg-main{
+    background-color: var(--main);
+}
+.bg-secondaryC{
+    background-color: var(--secondaryC);
+}
+.bg-accentC{
+    background-color: var(--accentC);
+}
+.bg-thirdC{
+    background-color: var(--thirdC);
+}
+.bg-darkC{
+    background-color: var(--darkC);
+}
+
+/* testi palette */
+.text-main{
+    color: var(--main);
+}
+.text-secondaryC{
+    color: var(--secondaryC);
+}
+.text-thirdC{
+    color: var(--thirdC);
+}
+.text-accentC{
+    color: var(--accentC);
+}
+.text-darkC{
+    color: var(--darkC);
+}
