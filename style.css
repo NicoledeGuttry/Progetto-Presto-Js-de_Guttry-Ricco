@@ -130,5 +130,16 @@ nav {
    background-color: rgb(180, 10, 47);
 }
 
+/* sezione card */
 
+.card{
+    border: 10px double var(--darkC);
+    padding: 20px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+.card:hover{
+    color: var(--thirdC);
+    transform: scale(1.2);
+}
 
