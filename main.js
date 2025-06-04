@@ -53,50 +53,32 @@ observer.observe(sectionTitle);
     let card = document.querySelectorAll('.card');
     let airplane = document.querySelectorAll('.bi-airplane-engines-fill');
     let bluesky = document.querySelectorAll('.bi-bluesky');
-    let envelope = document.querySelectorAll('.bi-envelope-at-fill');
+    let envelope = document.querySelectorAll('.bi-envelope-at-fill ');
 
     card.forEach((carta, i) => {
         let cardConfirm = false;
-
         carta.addEventListener('mouseenter', () => {
             if (cardConfirm == false) {
                 airplane[i].classList.remove('text-secondaryC');
-                bluesky[i].classList.remove('text-secondaryC');
-                envelope[i].classList.remove('text-secondaryC');
-
                 airplane[i].classList.add('text-accentC');
-                bluesky[i].classList.add('text-accentC');
-                envelope[i].classList.add('text-accentC');
 
             }else{
                 airplane[i].classList.remove('text-darkC');
-                bluesky[i].classList.remove('text-darkC');
-                envelope[i].classList.remove('text-darkC');
 
                 airplane[i].classList.add('text-sussess');
-                bluesky[i].classList.add('text-success');
-                envelope[i].classList.add('text-success');
             }
-        })
+        });
         carta.addEventListener('mouseleave', () => {
             if (cardConfirm == false) {
                 airplane[i].classList.remove('text-accentC');
-                bluesky[i].classList.remove('text-accentC');
-                envelope[i].classList.remove('text-accentC');
-
                 airplane[i].classList.add('text-darkC');
-                bluesky[i].classList.add('text-darkC');
-                envelope[i].classList.add('text-darkC');
-                cardCornifm = true;
+                      cardConfirm= true;
             }else{
                 airplane[i].classList.remove('text-accentC');
-                bluesky[i].classList.remove('text-accentC');
-                envelope[i].classList.remove('text-accentC');
-
                 airplane[i].classList.add('text-secondaryC');
-                bluesky[i].classList.add('text-secondaryC');
-                envelope[i].classList.add('text-secondaryC');
                 cardConfirm = false;
             }
-        })
-    })
+        });
+    });
+
+   
