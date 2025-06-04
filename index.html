@@ -57,7 +57,7 @@
   <!-- section -->
   <section class="container-fluid py-5 bg-accentC">
     <article class="row">
-      <div class="col-12 col-md-6 ">
+      <div class="col-8 col-md-6 ">
         <img class="img-fluid ms-5" data-aos="fade-right" data-aos-duration="3000"
           src="./media/bg_presto-removebg-preview.png" alt="illustrazione e-commerce">
       </div>
@@ -73,12 +73,59 @@
     </article>
   </section>
   <!-- section carousel -->
-  <section class="mb-5 bg-accentC">
+  <section class="bg-accentC">
     <div class="swiper mySwiper">
       <div class="swiper-wrapper">
-
-
       </div>
+    </div>
+  </section>
+  <!-- section card -->
+  <section class="container-fluid bg-accentC">
+    <div class="row justify-content-around">
+      <!-- card 1 -->
+      <div class="col-10 col-md-3 mt-5">
+        <div class="card bg-main" style="width: 18rem;">
+          <i class="bi bi-airplane-engines-fill fa-2x text-secondaryC text-center my-3"></i>
+          <div class="card-body">
+            <h3 class="card-title text-center text-accentC">Spedizioni</h3>
+            <p class="card-text text-center text-darkC">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              Quaerat, quos.
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- card 2 -->
+      <div class="col-10 col-md-3 mt-5">
+        <div class="card bg-main" style="width: 18rem;">
+          <i class="bi bi-bluesky fa-2x text-secondaryC text-center my-3"></i>
+          <div class="card-body">
+            <h3 class="card-title text-center text-accentC">Sostenibilità</h3>
+            <p class="card-text text-center text-darkC">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              Quaerat, quos.
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- card 3 -->
+      <div class="col-10 col-md-3 mt-5">
+        <div class="card bg-main" style="width: 18rem;">
+          <i class="bi bi-envelope-at-fill fa-2x text-secondaryC text-center my-3"></i>
+          <div class="card-body">
+            <h3 class="card-title text-center text-accentC">Comunicazione</h3>
+            <p class="card-text text-center text-darkC">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              Quaerat, quos.
+            </p>
+          </div>
+        </div>
+      </div>
+
+
+
+
+
+
+
+
     </div>
   </section>
 
@@ -103,33 +150,38 @@
       { 'name': 'Filippo', 'quote': 'Tutto perfetto', 'vote': '4' },
       { 'name': 'Sarah', 'quote': 'Tempistiche lunghe', 'vote': '3' },
     ];
-
     let swiperWrapper = document.querySelector('.swiper-wrapper');
-
     advises.forEach((recensione) => {
-        let div = document.createElement('div');
-        div.classList.add('swiper-slide');
-        div.innerHTML = `
-        <div class = "swiper-slide">
+      let div = document.createElement('div');
+      div.classList.add('swiper-slide');
+      div.innerHTML = `
+        <div class = "'swiper-slide', 'd-flex', 'align-items-center', 'justify-content-center'">
           <h3>${recensione.name}</h3>
           <p class="text-center">${recensione.quote}</p>
-          <div> class = "d-flex justify-content-center"></div>
+            <div class = "d-flex justify-content-center">
+                  ${createStars(recensione.vote)}
+            </div>
         </div>
         `;
-        swiperWrapper.appendChild(div);
-    })
+      swiperWrapper.appendChild(div);
+    });
+    // Funzione per creare le stelle
+    function createStars(voto) {
+      let final = '';
+      for (let i = 0; i < voto; i++) {
+        final += `<i class="bi bi-star-fill"></i>`
+      }
+      for (let i = 0; i < 5 - voto; i++) {
+        final += `<i class="bi bi-star"></i>`
+      }
+      return final;
+    }
   </script>
-
-
-
-
-
-
   <!-- swiper Js -->
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <!-- JS CUSTOM -->
   <script src="./main.js"></script>
-<!-- INITIALIZE AOS -->
+  <!-- INITIALIZE AOS -->
   <script>
     AOS.init();
   </script>
