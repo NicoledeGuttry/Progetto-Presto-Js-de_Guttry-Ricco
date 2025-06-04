@@ -40,3 +40,11 @@ let observer = new IntersectionObserver((entries) =>{
 });
 
 observer.observe(sectionTitle);
+
+
+// inizializzazione carosello
+
+  var swiper = new Swiper(".mySwiper", {
+      effect: "cards",
+      grabCursor: true,
+    });

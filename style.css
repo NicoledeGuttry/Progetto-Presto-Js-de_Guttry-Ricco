@@ -9,57 +9,67 @@ h2,
 h3 {
     font-family: "Nothing You Could Do", cursive;
 }
-.dettaglioTitolo{
+
+.dettaglioTitolo {
     font-family: "Nothing You Could Do", cursive;
 
 }
 
 /* palette colori */
 
-:root{
-    --main : #579AF2;
-    --secondaryC :#F26457;
-    --accentC :#F2EC99;
-    --thirdC :#1741BF;
-    --darkC :#0A1E59;
+:root {
+    --main: #579AF2;
+    --secondaryC: #F26457;
+    --accentC: #F2EC99;
+    --thirdC: #1741BF;
+    --darkC: #0A1E59;
 }
 
 
 /* palette bg */
-.bg-main{
+.bg-main {
     background-color: var(--main);
 }
-.bg-secondaryC{
+
+.bg-secondaryC {
     background-color: var(--secondaryC);
 }
-.bg-accentC{
+
+.bg-accentC {
     background-color: var(--accentC);
 }
-.bg-thirdC{
+
+.bg-thirdC {
     background-color: var(--thirdC);
 }
-.bg-darkC{
+
+.bg-darkC {
     background-color: var(--darkC);
 }
 
 /* testi palette */
-.text-main{
+.text-main {
     color: var(--main);
 }
-.text-secondaryC{
+
+.text-secondaryC {
     color: var(--secondaryC);
 }
-.text-thirdC{
+
+.text-thirdC {
     color: var(--thirdC);
 }
-.text-accentC{
+
+.text-accentC {
     color: var(--accentC);
 }
-.text-darkC{
+
+.text-darkC {
     color: var(--darkC);
 }
+
 /* Navbar */
-nav{
+nav {
     position: fixed;
 
 }
@@ -67,10 +77,10 @@ nav{
 
 
 /* header*/
-.wrapperTitolo{
+.wrapperTitolo {
     height: 100vh;
-    background: linear-gradient(rgba(87, 154, 242, 0.403),rgba(242, 236, 153, 0.71)), url(./media/pixel-art-7280249_1280-removebg-preview.png);
-    background-size: contain; 
+    background: linear-gradient(rgba(87, 154, 242, 0.403), rgba(242, 236, 153, 0.71)), url(./media/pixel-art-7280249_1280-removebg-preview.png);
+    background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
 }
@@ -78,6 +88,47 @@ nav{
 
 /* section */
 
-.fontNumbers{
+.fontNumbers {
     color: var(--main);
 }
+
+
+/* carosello */
+
+.swiper {
+    width: 240px;
+    height: 320px;
+}
+
+.swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.swiper-slide:nth-child(1n) {
+    background-color: rgb(206, 17, 17);
+}
+
+.swiper-slide:nth-child(2n) {
+    background-color: rgb(0, 140, 255);
+}
+
+.swiper-slide:nth-child(3n) {
+    background-color: rgb(10, 184, 111);
+}
+
+.swiper-slide:nth-child(4n) {
+    background-color: rgb(211, 122, 7);
+}
+
+.swiper-slide:nth-child(5n) {
+   background-color: rgb(180, 10, 47);
+}
+
+
+
