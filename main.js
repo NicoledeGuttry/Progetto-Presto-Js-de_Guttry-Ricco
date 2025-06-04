@@ -64,7 +64,6 @@ observer.observe(sectionTitle);
 
             }else{
                 airplane[i].classList.remove('text-darkC');
-
                 airplane[i].classList.add('text-sussess');
             }
         });
@@ -72,7 +71,7 @@ observer.observe(sectionTitle);
             if (cardConfirm == false) {
                 airplane[i].classList.remove('text-accentC');
                 airplane[i].classList.add('text-darkC');
-                      cardConfirm= true;
+                cardConfirm= true;
             }else{
                 airplane[i].classList.remove('text-accentC');
                 airplane[i].classList.add('text-secondaryC');
@@ -81,4 +80,4 @@ observer.observe(sectionTitle);
         });
     });
 
-   
+
