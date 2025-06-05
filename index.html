@@ -36,7 +36,7 @@
     <div class="container-fluid">
       <i class="bi bi-alarm-fill fa-2x text-secondaryC"></i>
       <a class="text-decoration-none text-accentC fs-4" href="#">Home</a>
-      <a class="text-decoration-none text-accentC fs-4" href="#">Elenco annunci</a>
+      <a class="text-decoration-none text-accentC fs-4" href="./annunci.html">Elenco annunci</a>
       <a class="text-decoration-none text-accentC fs-4" href="#">Novità</a>
       <form class="d-flex" role="search">
         <input class="form-control me-2" type="search" placeholder="Cerca" aria-label="Search" />
@@ -73,7 +73,7 @@
     </article>
   </section>
   <!-- section carousel -->
-  <section class="bg-accentC">
+  <section class="bg-accentC" id="carouselLink">
     <h2 class="text-darkC text-center py-5 display-1">Dicono di noi</h2>
     <div class="swiper mySwiper">
       <div class="swiper-wrapper">
@@ -81,7 +81,7 @@
     </div>
   </section>
   <!-- section card -->
-  <section class="container-fluid bg-accentC py-5">
+  <section class="container-fluid bg-accentC py-5" id="cardLink">
     <h2 class="text-darkC text-center py-5 display-1">Punti di forza</h2>
 
     <div class="row justify-content-around">
@@ -124,16 +124,16 @@
     </div>
   </section>
   <!-- section offerte -->
-  <section class="container-fluid bg-accentC px-5 py-5">
+  <section class="container-fluid bg-accentC px-5 py-5" id="offerteLink">
     <h2 class="text-darkC text-center py-5 display-1">Offerte del mese</h2>
     <div class="row" id="annuncementWrapper">
-     
+
     </div>
   </section>
   <!-- footer -->
 <footer class="bg-thirdC text-center text-lg-start">
-  <div class="container p-4">
-    <div class="row">
+  <div class="container p-4 ">
+    <div class="row ">
       <div class="col-lg-6 col-md-12 mb-4 mb-md-0">
         <h3 class="text-accentC">Informazioni</h3>
         <ul class="list-unstyled text-accentC">
@@ -143,10 +143,11 @@
           <li>Email: ciao@ciaogmail.com</li>
         </ul>
       </div>
-      <div class="col-lg-6 col-md-12 mb-4 mb-md-0">
+      <div class="col-lg-6 col-md-12 d-flex flex-column mb-4 mb-md-0 d-flex align-items-md-end">
         <h3 class="text-accentC">Naviga</h3>
-
-       
+        <a class="text-decoration-none text-accentC" href="#counterLink">Un pò di Numeri</a>
+        <a class="text-decoration-none text-accentC" href="#cardLink">Punti di forza</a>
+        <a class="text-decoration-none text-accentC" href="#offerteLink">Offerte</a>
       </div>
     </div>
   </div>
@@ -154,7 +155,7 @@
   <!-- fine footer -->
 
 
- 
+
 
   <!-- JS AOS  -->
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
