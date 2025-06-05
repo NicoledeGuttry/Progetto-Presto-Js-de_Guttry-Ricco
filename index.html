@@ -32,7 +32,7 @@
 
 <body>
   <!-- NAVBAR -->
-  <nav class="navbar bg-thirdC ">
+  <nav class="navbar bg-thirdC" id="nav">
     <div class="container-fluid">
       <i class="bi bi-alarm-fill fa-2x text-secondaryC"></i>
       <a class="text-decoration-none text-accentC fs-4" href="#">Home</a>
@@ -129,24 +129,6 @@
     <div class="row" id="annuncementWrapper">
       <div class="col-12 col-md-3">
   <!-- card con bottone modal -->
-        <div class="card bg-secondaryC text-thirdC text-center" style="width: 18rem;">
-          <div class="card-body">
-            <h3 class="card-title">Card title</h3>
-            <img src="https://picsum.photos/200/300" alt="immagine randomica picsum">
-            <button type="button" class="btn bg-accentC text-darkC mt-2 text-center" data-bs-toggle="modal" data-bs-target="#exampleModal">
-              Approfondisci
-            </button>
-          </div>
-        </div>
-
-
-
-
-
-
-
-
-
 
       </div>
     </div>
@@ -158,7 +140,7 @@
     <div class="modal-dialog">
       <div class="modal-content bg-main">
         <div class="modal-header">
-          <h1 class="modal-title fs-5" id="exampleModalLabel">Titolo</h1>
+          <h1 class="modal-title fs-5 text-start" id="exampleModalLabel">Titolo</h1>
           <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
         </div>
         <div class="modal-body text-center">
@@ -167,7 +149,7 @@
         </div>
         <div class="modal-footer">
           <button type="button" class="btn bg-secondaryC" data-bs-dismiss="modal">Close</button>
-         
+
         </div>
       </div>
     </div>

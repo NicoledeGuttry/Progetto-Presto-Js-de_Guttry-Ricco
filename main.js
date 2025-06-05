@@ -73,5 +73,55 @@ card.forEach((carta, i) => {
         }
     });
 });
+// sezione card con button modal
+
+let annuncementWrapper = document.querySelector('#annuncementWrapper');
+console.log(annuncementWrapper);
+
+let announcements = [
+    {'name' : 'Il dio del bosco', 'category' : 'Libri', 'price' : 20, 'description' : 'Trhiller avvincente'},
+    {'name' : 'Dune 2', 'category' : 'DVD', 'price' : 5, 'description' : 'Una delle saghe più rifatte di tutti i tempi'},
+    {'name' : 'Rocket league', 'category' : 'Gaming', 'price' : 0 , 'description' : 'Il gioco più toxic del mondo'},
+    {'name' : 'Il piccolo Principe', 'category' : 'Libri', 'price' : 30, 'description' : 'Il libro più famoso'},
+    {'name' : 'Parasite', 'category' : 'DVD', 'price' : 10, 'description' : 'Una delle saghe più acclamate di tutti i tempi'},
+    {'name' : 'Switch 2', 'category' : 'Gaming', 'price' : 500 , 'description' : 'Una console identica alla precedente, con un numero diverso davanti'},
+];
+
+announcements.forEach((annuncio, i)=> {
+    let div = document.createElement('div');
+    div.classList.add('col-12' , 'col-md-3');
+    div.innerHTML = `
+        <div class="card bg-secondaryC text-thirdC text-center" style="width: 18rem;">
+          <div class="card-body">
+            <h3 class="card-title">${annuncio.name}</h3>
+            <img src="https://picsum.photos/${200 + i}"  alt="immagine randomica picsum">
+            <button type="button" class="btn bg-accentC text-darkC mt-2 text-center" data-bs-toggle="modal" data-bs-target="#exampleModal">
+              Approfondisci
+            </button>
+          </div>
+        </div>
 
 
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content bg-main">
+                <div class="modal-header">
+                  <h1 class="modal-title fs-5 text-start" id="exampleModalLabel">${annuncio.name}</h1>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                 <p>${annuncio.description}</p>
+                 <p>${annuncio.price} €</p>
+                 <img src="https://picsum.photos/${300 + i}" alt="">
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn bg-secondaryC" data-bs-dismiss="modal">Close</button>
+
+                </div>
+              </div>
+            </div>
+          </div>
+    `;
+
+    annuncementWrapper.appendChild(div);
+});
