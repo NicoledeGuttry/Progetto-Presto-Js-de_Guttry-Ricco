@@ -54,7 +54,7 @@
       </div>
   </header>
   <!-- fine header -->
-  <!-- section -->
+  <!-- section counter -->
   <section class="container-fluid py-5 bg-accentC">
     <article class="row">
       <div class="col-8 col-md-6 ">
@@ -81,14 +81,14 @@
     </div>
   </section>
   <!-- section card -->
-  <section class="container-fluid bg-accentC ">
+  <section class="container-fluid bg-accentC py-5">
     <h2 class="text-darkC text-center py-5 display-1">Punti di forza</h2>
 
     <div class="row justify-content-around">
       <!-- card 1 -->
       <div class="col-10 col-md-3 d-flex justify-content-center ">
-        <div class="card bg-main" style="width: 90%;">
-          <i class="bi bi-airplane-engines-fill fa-2x text-secondaryC text-center my-3"></i>
+        <div class="card cardC bg-main" style="width: 90%;">
+          <i class="bi bi-airplane-engines-fill fa-2x text-secondaryC text-center my-3 icon"></i>
           <div class="card-body">
             <h3 class="card-title text-center text-accentC">Spedizioni</h3>
             <p class="card-text text-center text-darkC">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
@@ -99,8 +99,8 @@
       </div>
       <!-- card 2 -->
       <div class="col-10 col-md-3 d-flex justify-content-center ">
-        <div class="card bg-main" style="width: 90%;">
-          <i class="bi bi-bluesky fa-2x text-secondaryC text-center my-3"></i>
+        <div class="card cardC bg-main" style="width: 90%;">
+          <i class="bi bi-bluesky fa-2x text-secondaryC text-center my-3 icon"></i>
           <div class="card-body">
             <h3 class="card-title text-center text-accentC">Sostenibilità</h3>
             <p class="card-text text-center text-darkC">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
@@ -111,8 +111,8 @@
       </div>
       <!-- card 3 -->
       <div class="col-10 col-md-3 d-flex justify-content-center">
-        <div class="card bg-main" style="width: 90%;">
-          <i class="bi bi-envelope-at-fill fa-2x text-secondaryC text-center my-3"></i>
+        <div class="card cardC bg-main" style="width: 90%;">
+          <i class="bi bi-envelope-at-fill fa-2x text-secondaryC text-center my-3 icon"></i>
           <div class="card-body">
             <h3 class="card-title text-center text-accentC">Comunicazione</h3>
             <p class="card-text text-center text-darkC">Lorem ipsum dolor sit amet consectetur, adipisicing elit.
@@ -123,10 +123,55 @@
       </div>
     </div>
   </section>
+  <!-- section offerte -->
+  <section class="container-fluid bg-accentC px-5 py-5">
+    <h2 class="text-darkC text-center py-5 display-1">Offerte del mese</h2>
+    <div class="row" id="annuncementWrapper">
+      <div class="col-12 col-md-3">
+  <!-- card con bottone modal -->
+        <div class="card bg-secondaryC text-thirdC text-center" style="width: 18rem;">
+          <div class="card-body">
+            <h3 class="card-title">Card title</h3>
+            <img src="https://picsum.photos/200/300" alt="immagine randomica picsum">
+            <button type="button" class="btn bg-accentC text-darkC mt-2 text-center" data-bs-toggle="modal" data-bs-target="#exampleModal">
+              Approfondisci
+            </button>
+          </div>
+        </div>
 
 
 
 
+
+
+
+
+
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- modal -->
+  <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content bg-main">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">Titolo</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center">
+         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum, nesciunt!</p>
+         <img src="https://picsum.photos/200/300" alt="">
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn bg-secondaryC" data-bs-dismiss="modal">Close</button>
+         
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- JS AOS  -->
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>

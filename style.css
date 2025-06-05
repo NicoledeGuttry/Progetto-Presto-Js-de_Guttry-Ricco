@@ -132,13 +132,13 @@ nav {
 
 /* sezione card */
 
-.card{
+.cardC{
     border: 10px double var(--darkC);
     padding: 20px;
     border-radius: 20px;
     transition: 0.3s;
 }
-.card:hover{
+.cardC:hover{
     color: var(--thirdC);
     transform: scale(1.2);
 }
