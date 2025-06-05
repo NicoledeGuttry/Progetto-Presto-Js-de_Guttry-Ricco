@@ -16,7 +16,7 @@ function createInterval(finalNumber, span) {
         } else {
             clearInterval(interval);
         }
-    }, 100);
+    }, 90);
 }
 
 // createInterval(700, firstSpan);
@@ -32,7 +32,7 @@ let observer = new IntersectionObserver((entries) => {
 
     entries.forEach((entry) => {
         if (entry.isIntersecting && intersectionConfirm == true)
-            createInterval(700, firstSpan);
+        createInterval(700, firstSpan);
         createInterval(100, secondSpan);
         createInterval(150, thirdSpan);
         intersectionConfirm = false;
