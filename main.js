@@ -73,36 +73,36 @@ card.forEach((carta, i) => {
         }
     });
 });
+
 // sezione card con button modal
-
 let annuncementWrapper = document.querySelector('#annuncementWrapper');
-console.log(annuncementWrapper);
-
 let announcements = [
-    {'name' : 'Il dio del bosco', 'category' : 'Libri', 'price' : 20, 'description' : 'Trhiller avvincente'},
-    {'name' : 'Dune 2', 'category' : 'DVD', 'price' : 5, 'description' : 'Una delle saghe più rifatte di tutti i tempi'},
-    {'name' : 'Rocket league', 'category' : 'Gaming', 'price' : 0 , 'description' : 'Il gioco più toxic del mondo'},
-    {'name' : 'Il piccolo Principe', 'category' : 'Libri', 'price' : 30, 'description' : 'Il libro più famoso'},
-    {'name' : 'Parasite', 'category' : 'DVD', 'price' : 10, 'description' : 'Una delle saghe più acclamate di tutti i tempi'},
-    {'name' : 'Switch 2', 'category' : 'Gaming', 'price' : 500 , 'description' : 'Una console identica alla precedente, con un numero diverso davanti'},
+    { 'name': 'Il piccolo Principe', 'category': 'Bambini', 'price': 30, 'description': 'Il libro più famoso' },
+    { 'name': 'Parasite', 'category': 'Film', 'price': 10, 'description': 'Una delle saghe più acclamate di tutti i tempi' },
+    { 'name': 'Switch 2', 'category': 'Elettronica', 'price': 500, 'description': 'Una console identica alla precedente, con un numero diverso davanti' },
+    { 'name': 'Il dio del bosco', 'category': 'Libri', 'price': 20, 'description': 'Trhiller avvincente' },
+    { 'name': 'Dune 2', 'category': 'DVD', 'price': 5, 'description': 'Una delle saghe più rifatte di tutti i tempi' },
+    { 'name': 'Rocket league', 'category': 'Gaming', 'price': 0, 'description': 'Il gioco più toxic del mondo' },
+    
 ];
 
-announcements.forEach((annuncio, i)=> {
-    let div = document.createElement('div');
-    div.classList.add('col-12' , 'col-md-3');
-    div.innerHTML = `
+announcements.forEach((annuncio, i) => {
+    if (i < announcements.length - 2) {
+
+        let div = document.createElement('div');
+        div.classList.add('col-12', 'col-md-3', 'd-flex', 'justify-content-center');
+        div.innerHTML = `
         <div class="card bg-secondaryC text-thirdC text-center" style="width: 18rem;">
           <div class="card-body">
             <h3 class="card-title">${annuncio.name}</h3>
             <img src="https://picsum.photos/${200 + i}"  alt="immagine randomica picsum">
-            <button type="button" class="btn bg-accentC text-darkC mt-2 text-center" data-bs-toggle="modal" data-bs-target="#exampleModal">
+            <button type="button" class="btn bg-accentC text-darkC mt-2 text-center" data-bs-toggle="modal" data-bs-target="#${annuncio.category}">
               Approfondisci
             </button>
           </div>
         </div>
 
-
-        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal fade" id="${annuncio.category}" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
             <div class="modal-dialog">
               <div class="modal-content bg-main">
                 <div class="modal-header">
@@ -115,7 +115,7 @@ announcements.forEach((annuncio, i)=> {
                  <img src="https://picsum.photos/${300 + i}" alt="">
                 </div>
                 <div class="modal-footer">
-                  <button type="button" class="btn bg-secondaryC" data-bs-dismiss="modal">Close</button>
+                  <button type="button" class="btn bg-secondaryC" data-bs-dismiss="modal">Chiudi</button>
 
                 </div>
               </div>
@@ -123,5 +123,6 @@ announcements.forEach((annuncio, i)=> {
           </div>
     `;
 
-    annuncementWrapper.appendChild(div);
+        annuncementWrapper.appendChild(div);
+    }
 });
