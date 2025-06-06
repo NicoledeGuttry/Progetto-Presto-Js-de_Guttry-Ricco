@@ -147,3 +147,14 @@ h3 {
     transform: scale(1.2);
 }
 
+
+/* cards sezione annunci */
+
+.annuncement-card{
+    height: 300px;
+    width: 300px;
+    border: 2px solid var(--thirdC);
+    border-radius: 10%;
+    text-decoration: none;
+    background-color: var(--main);
+}

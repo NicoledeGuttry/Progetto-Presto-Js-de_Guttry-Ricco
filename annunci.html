@@ -54,12 +54,79 @@
       </div>
   </header>
   <!-- fine header -->
+  <!-- section annunci -->
+  <section class="container-fluid bg-accentC">
+    <h2 class="text-darkC display-2 text-center">I nostri articoli</h2>
+    <div class="row bg-danger">
+      <div class="col-12 col-md-3">
+        <div class="accordion accordion-flush" id="accordionFlushExample">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed bg-main text-darkC fw-bold" type="button"
+                data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false"
+                aria-controls="flush-collapseOne">
+                Categorie
+              </button>
+            </h2>
+            <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <div class="accordion-body" id="categoryWrapper">
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="radioDefault" id="All" checked>
+                  <label class="form-check-label" for="All">
+                    Tutte le categorie
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed bg-main text-darkC fw-bold" type="button"
+                data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false"
+                aria-controls="flush-collapseTwo">
+                Prezzo
+              </button>
+            </h2>
+            <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <input type="range">
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed bg-main text-darkC fw-bold" type="button"
+                data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false"
+                aria-controls="flush-collapseThree">
+                Parola Chiave
+              </button>
+            </h2>
+            <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+              <input type="text">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- contenitore cards annunci -->
+    <div class="col-12 col-md-9">
+      <div class="row bg-success" id="cardsWrapper"></div>
+      <div class="col-12 col-md-3 my-3 d-flex justify-content-center">
+        <div class="annuncement-card d-flex flex-column text-center">
+          <div>
+            <img class="mt-2" src="https://picsum.photos/200" alt="immagine casuale">
+          </div>
+          <h4>Nome Articolo</h4>
+          <h5>Categoria Articolo</h5>
+          <p>Prezzo Articolo</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
 
 
 
   <!-- footer -->
-<!-- <footer class="bg-thirdC text-center text-lg-start">
+  <!-- <footer class="bg-thirdC text-center text-lg-start">
   <div class="container p-4 ">
     <div class="row ">
       <div class="col-lg-6 col-md-12 mb-4 mb-md-0">
