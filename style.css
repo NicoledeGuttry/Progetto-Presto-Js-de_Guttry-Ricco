@@ -74,7 +74,7 @@ h3 {
     top: 0px;
     width: 100%;
     z-index: 3;
-    overflow: hidden;
+
 }
 
 
@@ -85,8 +85,10 @@ h3 {
     background: linear-gradient(rgba(87, 154, 242, 0.403), rgba(242, 236, 153, 0.71)), url(./media/pixel-art-7280249_1280-removebg-preview.png);
     background-size: contain;
     background-repeat: no-repeat;
-    background-position: right;
+    background-position:right;
+    background-position-y: bottom;
 }
+
 
 h1{
     margin-left: 60px;
