@@ -29,13 +29,13 @@ let sectionTitle = document.querySelector('#sectionTitle');
 let intersectionConfirm = true;
 
 let observer = new IntersectionObserver((entries) => {
-
     entries.forEach((entry) => {
-        if (entry.isIntersecting && intersectionConfirm == true)
-        createInterval(700, firstSpan);
-        createInterval(100, secondSpan);
-        createInterval(150, thirdSpan);
-        intersectionConfirm = false;
+        if (entry.isIntersecting && intersectionConfirm == true){
+            createInterval(500, firstSpan);
+            createInterval(100, secondSpan);
+            createInterval(150, thirdSpan);
+            intersectionConfirm = false;
+        }
     });
 });
 
@@ -83,14 +83,14 @@ let announcements = [
     { 'name': 'Il dio del bosco', 'category': 'Libri', 'price': 20, 'description': 'Trhiller avvincente' },
     { 'name': 'Dune 2', 'category': 'DVD', 'price': 5, 'description': 'Una delle saghe più rifatte di tutti i tempi' },
     { 'name': 'Rocket league', 'category': 'Gaming', 'price': 0, 'description': 'Il gioco più toxic del mondo' },
-    
+
 ];
 
 announcements.forEach((annuncio, i) => {
     if (i < announcements.length - 2) {
 
         let div = document.createElement('div');
-        div.classList.add('col-12', 'col-md-3', 'd-flex', 'justify-content-center');
+        div.classList.add('col-12', 'col-md-3', 'd-flex', 'justify-content-center', 'my-2');
         div.innerHTML = `
         <div class="card bg-secondaryC text-thirdC text-center" style="width: 18rem;">
           <div class="card-body">
