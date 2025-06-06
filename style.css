@@ -152,9 +152,14 @@ h3 {
 
 .annuncement-card{
     height: 300px;
-    width: 300px;
+    width: 200px;
     border: 2px solid var(--thirdC);
     border-radius: 10%;
     text-decoration: none;
     background-color: var(--main);
+}
+
+.imgCards{
+    height: 150px;
+    border-radius: 10%;
 }
