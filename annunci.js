@@ -69,7 +69,7 @@ fetch("./annunci.json").then((response)=>response.json()).then((data)=>{
             filteredByCategory(checkInput.id);
         })
     });
-    
+
     // filtro per prezzo
     let priceInput = document.querySelector('#priceInput');
     let incrementNumber = document.querySelector('#incrementNumber');
@@ -87,7 +87,7 @@ fetch("./annunci.json").then((response)=>response.json()).then((data)=>{
     function filteredByPrice(prezzo){
         let filtered = data.filter((annuncio)=>annuncio.price <= prezzo);
         showCards(filtered);
-    } 
+    }
 
     priceInput.addEventListener('input',()=>{
         filteredByPrice(Number(priceInput.value));
@@ -95,7 +95,15 @@ fetch("./annunci.json").then((response)=>response.json()).then((data)=>{
     });
 
     // filtro per parola chiave
+    let wordInput = document.querySelector('#wordInput');
 
+    function filterByWord(parolaChiave){
+        let filtered = data.filter((annuncio)=>annuncio.name.toLowerCase().includes(parolaChiave.toLowerCase()));
+        showCards(filtered);
+    }
+    wordInput.addEventListener('input',()=>{
+        filterByWord(wordInput.value);
+    });
 
 
 
