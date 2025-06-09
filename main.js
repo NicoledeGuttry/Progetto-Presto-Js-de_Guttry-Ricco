@@ -127,7 +127,7 @@ announcements.forEach((annuncio, i) => {
     }
 });
 
-// scroller darkmode-lightmode 
+// scroller darkmode-lightmode
 let nav = document.querySelector('#nav');
 let scroller = document.querySelector('#scroller');
 let scroller2 = document.querySelector('#scroller2');
@@ -172,7 +172,7 @@ btnMode.addEventListener('click', ()=>{
         iconSun.classList.add('d-none');
         isClicked = false;
     } else{
-         localStorage.setItem('mode', 'light');
+        localStorage.setItem('mode', 'light');
         document.documentElement.style.setProperty('--accentC','rgb(242, 236, 153)');
         document.documentElement.style.setProperty('--darkC','rgb(10, 30, 89)');
         iconMoon.classList.add('d-none');
@@ -182,7 +182,7 @@ btnMode.addEventListener('click', ()=>{
 });
 
 
-       let storage = localStorage.getItem ('mode');
+let storage = localStorage.getItem ('mode');
 
  if(storage == 'dark'){
         document.documentElement.style.setProperty('--accentC','rgb(10, 30, 89)');
@@ -196,8 +196,6 @@ btnMode.addEventListener('click', ()=>{
         document.documentElement.style.setProperty('--darkC','rgb(10, 30, 89)');
         iconMoon.classList.add('d-none');
         iconSun.classList.remove('d-none');
-
-     
     };
 
-    console.log(storage);
+
