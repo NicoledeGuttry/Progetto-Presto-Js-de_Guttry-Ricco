@@ -4,15 +4,12 @@
     font-family: "Alumni Sans SC", sans-serif;
 }
 
-h1,
-h2,
-h3 {
+h1,h2,h3 {
     font-family: "Nothing You Could Do", cursive;
 }
 
 .dettaglioTitolo {
     font-family: "Nothing You Could Do", cursive;
-
 }
 
 /* palette colori */
@@ -67,6 +64,12 @@ h3 {
 .text-darkC {
     color: var(--darkC);
 }
+body{
+    overflow-x: hidden;
+    margin: 0px;
+    padding: 0px;
+
+}
 
 /* Navbar */
 #nav {
@@ -74,15 +77,11 @@ h3 {
     top: 0px;
     width: 100%;
     z-index: 3;
-
 }
-
-
 
 /* header*/
 .wrapperTitolo {
     height: 100vh;
-    /* background: linear-gradient(rgba(87, 154, 242, 0.403), rgba(242, 236, 153, 0.71)), url(./media/pixel-art-7280249_1280-removebg-preview.png); */
     background: url(./media/pixel-art-7280249_1280-removebg-preview.png);
     background-size: contain;
     background-repeat: no-repeat;
@@ -90,20 +89,16 @@ h3 {
     background-position-y: bottom;
 }
 
-
 h1 {
-    margin-left: 80px;
+    margin-left: 5px;
 }
 
 /* section */
-
 .fontNumbers {
     color: var(--main);
 }
 
-
 /* carosello */
-
 .swiper {
     width: 240px;
     height: 320px;
@@ -141,7 +136,6 @@ h1 {
 }
 
 /* sezione card */
-
 .cardC {
     border: 10px double var(--darkC);
     padding: 20px;
@@ -154,9 +148,7 @@ h1 {
     transform: scale(1.2);
 }
 
-
 /* cards sezione annunci */
-
 .annuncement-card {
     height: 300px;
     width: 200px;
@@ -171,9 +163,7 @@ h1 {
     border-radius: 10%;
 }
 
-
 /* input card annunci */
-
 #wordInput {
     margin-left: 45px;
     border-color: var(--thirdC);
@@ -182,7 +172,6 @@ h1 {
 }
 
 /* style pagina Team */
-
 .circle {
     height: 300px;
     width: 300px;
@@ -223,8 +212,8 @@ h1 {
     background-repeat: no-repeat;
     background-size: contain;
     cursor: pointer;
-    
 }
+
 .peopleCards{
     height: 350px;
     width: 300px;
@@ -241,19 +230,17 @@ h1 {
     background-size: contain;
     justify-content: space-between;
     padding: 5px;
-
 }
 
 /* scroller */
-
 #scroller{
     text-decoration: none;
     bottom: 20px;
     right: 20px;
     position: fixed;
     z-index: 3;
- 
 }
+
 #scroller2{
     text-decoration: none;
     bottom: 20px;
