@@ -86,12 +86,12 @@ h3 {
     background: url(./media/pixel-art-7280249_1280-removebg-preview.png);
     background-size: contain;
     background-repeat: no-repeat;
-    background-position:right;
+    background-position: right;
     background-position-y: bottom;
 }
 
 
-h1{
+h1 {
     margin-left: 80px;
 }
 
@@ -121,11 +121,11 @@ h1{
 }
 
 .swiper-slide:nth-child(1n) {
-    background-color:rgb(242, 100, 87) ;
+    background-color: rgb(242, 100, 87);
 }
 
 .swiper-slide:nth-child(2n) {
-    background-color:rgb(23, 65, 191);
+    background-color: rgb(23, 65, 191);
 }
 
 .swiper-slide:nth-child(3n) {
@@ -137,18 +137,19 @@ h1{
 }
 
 .swiper-slide:nth-child(5n) {
-   background-color: rgb(180, 10, 47);
+    background-color: rgb(180, 10, 47);
 }
 
 /* sezione card */
 
-.cardC{
+.cardC {
     border: 10px double var(--darkC);
     padding: 20px;
     border-radius: 20px;
     transition: 0.3s;
 }
-.cardC:hover{
+
+.cardC:hover {
     color: var(--thirdC);
     transform: scale(1.2);
 }
@@ -156,7 +157,7 @@ h1{
 
 /* cards sezione annunci */
 
-.annuncement-card{
+.annuncement-card {
     height: 300px;
     width: 200px;
     border: 2px solid var(--thirdC);
@@ -165,7 +166,57 @@ h1{
     background-color: var(--main);
 }
 
-.imgCards{
+.imgCards {
     height: 150px;
     border-radius: 10%;
+}
+
+
+/* input card annunci */
+
+#wordInput {
+    margin-left: 45px;
+    border-color: var(--thirdC);
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* style pagina Team */
+
+.circle {
+    height: 350px;
+    width: 350px;
+    border: 4px solid var(--secondaryC);
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.opener {
+    height: 100px;
+    width: 100px;
+    border-radius: 100%;
+    border: 3px solid var(--thirdC);
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--darkC);
+    z-index: 1;
+    cursor: pointer;
+}
+
+.moved {
+    height: 100px;
+    width: 100px;
+    border-radius: 100%;
+    border: 3px solid var(--thirdC);
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--darkC);
+
 }

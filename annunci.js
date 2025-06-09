@@ -53,12 +53,16 @@ fetch("./annunci.json").then((response)=>response.json()).then((data)=>{
 
     // filtro per categoria
 
-    function filteredByCategory (categoria){
+    function filterByCategory (array){
+        let arrayFromNodList = Array.from(checkInputs);
+        let bottonChecked = arrayFromNodList.find((bottone)=>bottone.checked);
+        let categoria = bottonChecked.id;
+
         if(categoria != 'All'){
-            let filtered = data.filter((annuncio)=>annuncio.category == categoria);
-            showCards(filtered);
+            let filtered = array.filter((annuncio)=>annuncio.category == categoria);
+            return filtered;
         } else {
-            showCards(data);
+           return data;
         }
     }
 
@@ -66,7 +70,7 @@ fetch("./annunci.json").then((response)=>response.json()).then((data)=>{
 
     checkInputs.forEach((checkInput)=>{
         checkInput.addEventListener('click',()=>{
-            filteredByCategory(checkInput.id);
+            globalFilter();
         })
     });
 
@@ -84,31 +88,37 @@ fetch("./annunci.json").then((response)=>response.json()).then((data)=>{
     }
     setPriceInput();
 
-    function filteredByPrice(prezzo){
-        let filtered = data.filter((annuncio)=>annuncio.price <= prezzo);
-        showCards(filtered);
+    function filterByPrice(array){
+        let filtered = array.filter((annuncio)=>annuncio.price <= priceInput.value);
+        return filtered;
     }
 
     priceInput.addEventListener('input',()=>{
-        filteredByPrice(Number(priceInput.value));
         incrementNumber.innerHTML = priceInput.value;
+        globalFilter();
     });
 
     // filtro per parola chiave
     let wordInput = document.querySelector('#wordInput');
 
-    function filterByWord(parolaChiave){
-        let filtered = data.filter((annuncio)=>annuncio.name.toLowerCase().includes(parolaChiave.toLowerCase()));
-        showCards(filtered);
+    function filterByWord(array){
+        let parola = wordInput.value;
+        let filtered = array.filter((annuncio)=>annuncio.name.toLowerCase().includes(parola.toLowerCase()));
+        return filtered;
     }
     wordInput.addEventListener('input',()=>{
-        filterByWord(wordInput.value);
+       globalFilter(wordInput.value);
     });
 
 
 
 
-
+    function globalFilter(){
+    let filteredByCategory = filterByCategory(data);
+    let filteredByPrice = filterByPrice (filteredByCategory);
+    let filteredByWord = filterByWord (filteredByPrice);
+    showCards(filteredByWord);
+     }
 
 
 
