@@ -18,11 +18,11 @@ h3 {
 /* palette colori */
 
 :root {
-    --main: #579AF2;
-    --secondaryC: #F26457;
-    --accentC: #F2EC99;
-    --thirdC: #1741BF;
-    --darkC: #0A1E59;
+    --main: rgb(87, 154, 242);
+    --secondaryC: rgb(242, 100, 87);
+    --accentC: rgb(242, 236, 153);
+    --thirdC: lch(33.4% 77.82 297.07);
+    --darkC: rgb(10, 30, 89);
 }
 
 
@@ -219,9 +219,11 @@ h1 {
     align-items: center;
     background-color: var(--darkC);
     transition: 1s;
-    background-position: cover;
+    background-position: center;
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: contain;
+    cursor: pointer;
+    
 }
 .peopleCards{
     height: 350px;
@@ -234,7 +236,28 @@ h1 {
     color: var(--secondaryC);
     font-weight: bold;
     flex-direction: column;
-    background-position: cover;
+    background-position: center;
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: contain;
+    justify-content: space-between;
+    padding: 5px;
+
+}
+
+/* scroller */
+
+#scroller{
+    text-decoration: none;
+    bottom: 20px;
+    right: 20px;
+    position: fixed;
+    z-index: 3;
+ 
+}
+#scroller2{
+    text-decoration: none;
+    bottom: 20px;
+    left: 20px;
+    position: fixed;
+    z-index: 3;
 }

@@ -126,3 +126,78 @@ announcements.forEach((annuncio, i) => {
         annuncementWrapper.appendChild(div);
     }
 });
+
+// scroller darkmode-lightmode 
+let nav = document.querySelector('#nav');
+let scroller = document.querySelector('#scroller');
+let scroller2 = document.querySelector('#scroller2');
+let navIcon = document.querySelector('#navIcon');
+let btnNav = document.querySelector ('#btnNav');
+
+window.addEventListener('scroll', ()=>{
+    if(window.scrollY > 0){
+        nav.classList.remove('bg-thirdC');
+        nav.classList.add('bg-darkC');
+        scroller.classList.remove('d-none');
+        scroller2.classList.remove('d-none');
+        navIcon.classList.remove('text-secondaryC');
+        navIcon.classList.add('text-thirdC');
+        btnNav.classList.remove('text-accentC');
+        btnNav.classList.add('text-thirdC');
+    } else{
+        nav.classList.add('bg-thirdC');
+        nav.classList.remove('bg-darkC');
+        scroller.classList.add('d-none');
+        scroller2.classList.add('d-none');
+        navIcon.classList.add('text-secondaryC');
+        navIcon.classList.remove('text-thirdC');
+        btnNav.classList.add('text-accentC');
+        btnNav.classList.remove('text-thirdC');
+    }
+})
+// bottone darkmode/lightmode
+
+let btnMode = document.querySelector('#btnMode');
+let iconSun = document.querySelector ('#iconSun');
+let iconMoon = document.querySelector ('#iconMoon');
+let isClicked = true;
+
+btnMode.addEventListener('click', ()=>{
+
+    localStorage.setItem('mode', 'dark');
+    if(isClicked = true){
+        document.documentElement.style.setProperty('--accentC','rgb(10, 30, 89)');
+        document.documentElement.style.setProperty('--darkC','rgb(242, 100, 87)');
+        iconMoon.classList.remove('d-none');
+        iconSun.classList.add('d-none');
+        isClicked = false;
+    } else{
+         localStorage.setItem('mode', 'light');
+        document.documentElement.style.setProperty('--accentC','rgb(242, 236, 153)');
+        document.documentElement.style.setProperty('--darkC','rgb(10, 30, 89)');
+        iconMoon.classList.add('d-none');
+        iconSun.classList.remove('d-none');
+        isClicked = true;
+    }
+});
+
+
+       let storage = localStorage.getItem ('mode');
+
+ if(storage == 'dark'){
+        document.documentElement.style.setProperty('--accentC','rgb(10, 30, 89)');
+        document.documentElement.style.setProperty('--darkC','rgb(242, 100, 87)');
+        iconMoon.classList.remove('d-none');
+        iconSun.classList.add('d-none');
+    } else{
+
+        localStorage.setItem('mode', 'light');
+        document.documentElement.style.setProperty('--accentC','rgb(242, 236, 153)');
+        document.documentElement.style.setProperty('--darkC','rgb(10, 30, 89)');
+        iconMoon.classList.add('d-none');
+        iconSun.classList.remove('d-none');
+
+     
+    };
+
+    console.log(storage);

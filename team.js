@@ -6,9 +6,9 @@
 
 let people = [
 
-    {'name' : 'Porco Rosso', 'features' : 'sa portare i deltaplani' , 'url' : './media/porco_rosso.png'},
+    {'name' : 'Porco Rosso', 'features' : 'sa portare i deltaplani' , 'url' : './media/porco.png'},
     {'name' : 'Sonic', 'features' : ' se corre non lo pigli', 'url' : './media/sonic.png'},
-    {'name' : 'Ethan Drake', 'features' : 'stagista di Indy', 'url' : './media/Nathan_Drake_.png'},
+    {'name' : 'Ethan Drake', 'features' : 'stagista di Indy', 'url' : './media/nathan.png'},
     {'name' : 'Indy', 'features' : 'occhio alla frusta ', 'url' : './media/indy.png'},
 
 ];

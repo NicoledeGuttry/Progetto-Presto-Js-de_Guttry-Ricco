@@ -30,7 +30,23 @@
     <link rel="stylesheet" href="./style.css">
 </head>
 
-<body>
+<body> 
+<!-- SCROLLER -->
+  <div class="d-none" id="scroller">
+    <a href="#">
+      <button class="btnC">
+        <i class="fa-regular fa-hand-pointer fa-2x"></i>
+      </button>
+    </a>
+  </div>
+  <!-- Darkmode -->
+  <div class="d-none" id="scroller2">
+    <button class="btnC" id="btnMode">
+      <i class="fa-solid fa-sun fa-2x" id="iconSun"></i>
+      <i class="fa-solid fa-moon fa-2x d-none" id="iconMoon"></i>
+    </button>
+  </div>
+
     <!-- NAVBAR -->
     <nav class="navbar bg-thirdC" id="nav">
         <div class="container-fluid">
@@ -56,6 +72,7 @@
     <!-- fine header -->
     <!-- section icone -->
     <section class="container-fluid bg-accentC " id="teamLink">
+        <h2 class="text-darkC text-center py-5 display-1">Chi siamo</h2>
         <div class="row vh-100">
             <div class="col-12 col-md-6 d-flex justify-content-center align-items-center colWrapperIcon">
                 <div class="circle">
@@ -70,16 +87,6 @@
             </div>
         </div>
     </section>
-
-
-
-
-
-
-
-
-
-
 
     <!-- footer -->
     <footer class="bg-thirdC text-center text-lg-start">

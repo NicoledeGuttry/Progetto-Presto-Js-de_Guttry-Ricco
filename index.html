@@ -30,17 +30,32 @@
   <link rel="stylesheet" href="./style.css">
 </head>
 
-<body>
+<body class="lightMode">
+  <!-- SCROLLER -->
+  <div class="d-none" id="scroller">
+    <a href="#">
+      <button class="btnC">
+        <i class="fa-regular fa-hand-pointer fa-2x"></i>
+      </button>
+    </a>
+  </div>
+  <!-- Darkmode -->
+  <div class="d-none" id="scroller2">
+    <button class="btnC" id="btnMode">
+      <i class="fa-solid fa-sun fa-2x" id="iconSun"></i>
+      <i class="fa-solid fa-moon fa-2x d-none" id="iconMoon"></i>
+    </button>
+  </div>
   <!-- NAVBAR -->
   <nav class="navbar bg-thirdC" id="nav">
     <div class="container-fluid">
-      <i class="bi bi-alarm-fill fa-2x text-secondaryC"></i>
+      <i class="bi bi-alarm-fill fa-2x text-secondaryC" id="navIcon"></i>
       <a class="text-decoration-none text-accentC fs-4" href="#">Home</a>
       <a class="text-decoration-none text-accentC fs-4" href="./prodotti.html">Prodotti</a>
       <a class="text-decoration-none text-accentC fs-4" href="./team.html">Il nostro Team</a>
       <form class="d-flex" role="search">
         <input class="form-control me-2" type="search" placeholder="Cerca" aria-label="Search" />
-        <button class="btn bg-secondaryC" type="submit"><i class="bi bi-search text-accentC"></i></button>
+        <button class="btn bg-secondaryC" type="submit"><i class="bi bi-search text-accentC" id="btnNav"></i></button>
       </form>
     </div>
   </nav>
@@ -63,8 +78,10 @@
       </div>
       <div class="col-12 col-md-6 d-flex flex-column">
         <h2 class="text-darkC text-center display-2" id="sectionTitle">Un pò di Numeri</h2>
-         <p class="text-secondaryC text-center display-4"><span class="fontNumbers" id="firstSpan"> 0 </span> Utenti online</p>
-        <p class="text-secondaryC text-center display-4"><span class="fontNumbers" id="secondSpan"> 0 </span> Articoli venduti</p>
+        <p class="text-secondaryC text-center display-4"><span class="fontNumbers" id="firstSpan"> 0 </span> Utenti
+          online</p>
+        <p class="text-secondaryC text-center display-4"><span class="fontNumbers" id="secondSpan"> 0 </span> Articoli
+          venduti</p>
         <p class="text-secondaryC text-center display-4"><span class="fontNumbers" id="thirdSpan"> 0 </span> Recensioni
         </p>
       </div>
@@ -128,27 +145,27 @@
     </div>
   </section>
   <!-- footer -->
-<footer class="bg-thirdC text-center text-lg-start">
-  <div class="container p-4 ">
-    <div class="row ">
-      <div class="col-lg-6 col-md-12 mb-4 mb-md-0">
-        <h3 class="text-accentC">Informazioni</h3>
-        <ul class="list-unstyled text-accentC">
-          <li>P.Iva: 000022222</li>
-          <li>Telefono: 3334444666</li>
-          <li>Indirizzo: Via Luna 7</li>
-          <li>Email: ciao@ciaogmail.com</li>
-        </ul>
-      </div>
-      <div class="col-lg-6 col-md-12 d-flex flex-column mb-4 mb-md-0 d-flex align-items-md-end">
-        <h3 class="text-accentC">Naviga</h3>
-        <a class="text-decoration-none text-accentC" href="#counterLink">Un pò di Numeri</a>
-        <a class="text-decoration-none text-accentC" href="#cardLink">Punti di forza</a>
-        <a class="text-decoration-none text-accentC" href="#offerteLink">Offerte</a>
+  <footer class="bg-thirdC text-center text-lg-start">
+    <div class="container p-4 ">
+      <div class="row ">
+        <div class="col-lg-6 col-md-12 mb-4 mb-md-0">
+          <h3 class="text-accentC">Informazioni</h3>
+          <ul class="list-unstyled text-accentC">
+            <li>P.Iva: 000022222</li>
+            <li>Telefono: 3334444666</li>
+            <li>Indirizzo: Via Luna 7</li>
+            <li>Email: ciao@ciaogmail.com</li>
+          </ul>
+        </div>
+        <div class="col-lg-6 col-md-12 d-flex flex-column mb-4 mb-md-0 d-flex align-items-md-end">
+          <h3 class="text-accentC">Naviga</h3>
+          <a class="text-decoration-none text-accentC" href="#counterLink">Un pò di Numeri</a>
+          <a class="text-decoration-none text-accentC" href="#cardLink">Punti di forza</a>
+          <a class="text-decoration-none text-accentC" href="#offerteLink">Offerte</a>
+        </div>
       </div>
     </div>
-  </div>
-</footer>
+  </footer>
   <!-- fine footer -->
 
 
