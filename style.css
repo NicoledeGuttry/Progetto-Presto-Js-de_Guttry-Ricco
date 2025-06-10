@@ -18,7 +18,7 @@ h1,h2,h3 {
     --main: rgb(87, 154, 242);
     --secondaryC: rgb(242, 100, 87);
     --accentC: rgb(242, 236, 153);
-    --thirdC: lch(33.4% 77.82 297.07);
+    --thirdC: rgb(23, 65, 191);
     --darkC: rgb(10, 30, 89);
 }
 
@@ -90,7 +90,7 @@ body{
 }
 
 h1 {
-    margin-left: 5px;
+    margin-left: 60px;
 }
 
 /* section */

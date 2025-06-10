@@ -162,40 +162,40 @@ let iconSun = document.querySelector ('#iconSun');
 let iconMoon = document.querySelector ('#iconMoon');
 let isClicked = true;
 
-btnMode.addEventListener('click', ()=>{
+// btnMode.addEventListener('click', ()=>{
 
-    localStorage.setItem('mode', 'dark');
-    if(isClicked = true){
-        document.documentElement.style.setProperty('--accentC','rgb(10, 30, 89)');
-        document.documentElement.style.setProperty('--darkC','rgb(242, 100, 87)');
-        iconMoon.classList.remove('d-none');
-        iconSun.classList.add('d-none');
-        isClicked = false;
-    } else{
-        localStorage.setItem('mode', 'light');
-        document.documentElement.style.setProperty('--accentC','rgb(242, 236, 153)');
-        document.documentElement.style.setProperty('--darkC','rgb(10, 30, 89)');
-        iconMoon.classList.add('d-none');
-        iconSun.classList.remove('d-none');
-        isClicked = true;
-    }
-});
+//     localStorage.setItem('mode', 'dark');
+//     if(isClicked = true){
+//         document.documentElement.style.setProperty('--accentC','rgb(10, 30, 89)');
+//         document.documentElement.style.setProperty('--darkC','rgb(242, 100, 87)');
+//         iconMoon.classList.remove('d-none');
+//         iconSun.classList.add('d-none');
+//         isClicked = false;
+//     } else{
+//         localStorage.setItem('mode', 'light');
+//         document.documentElement.style.setProperty('--accentC','rgb(242, 236, 153)');
+//         document.documentElement.style.setProperty('--darkC','rgb(10, 30, 89)');
+//         iconMoon.classList.add('d-none');
+//         iconSun.classList.remove('d-none');
+//         isClicked = true;
+//     }
+// });
 
 
-let storage = localStorage.getItem ('mode');
+// let storage = localStorage.getItem ('mode');
 
- if(storage == 'dark'){
-        document.documentElement.style.setProperty('--accentC','rgb(10, 30, 89)');
-        document.documentElement.style.setProperty('--darkC','rgb(242, 100, 87)');
-        iconMoon.classList.remove('d-none');
-        iconSun.classList.add('d-none');
-    } else{
+//  if(storage == 'dark'){
+//         document.documentElement.style.setProperty('--accentC','rgb(10, 30, 89)');
+//         document.documentElement.style.setProperty('--darkC','rgb(242, 100, 87)');
+//         iconMoon.classList.remove('d-none');
+//         iconSun.classList.add('d-none');
+//     } else{
 
-        localStorage.setItem('mode', 'light');
-        document.documentElement.style.setProperty('--accentC','rgb(242, 236, 153)');
-        document.documentElement.style.setProperty('--darkC','rgb(10, 30, 89)');
-        iconMoon.classList.add('d-none');
-        iconSun.classList.remove('d-none');
-    };
+//         localStorage.setItem('mode', 'light');
+//         document.documentElement.style.setProperty('--accentC','rgb(242, 236, 153)');
+//         document.documentElement.style.setProperty('--darkC','rgb(10, 30, 89)');
+//         iconMoon.classList.add('d-none');
+//         iconSun.classList.remove('d-none');
+//     };
 
 
