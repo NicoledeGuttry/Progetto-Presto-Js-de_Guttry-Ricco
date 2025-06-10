@@ -64,11 +64,16 @@ h1,h2,h3 {
 .text-darkC {
     color: var(--darkC);
 }
+
 body{
     overflow-x: hidden;
     margin: 0px;
     padding: 0px;
+}
 
+.lightMode{
+    background-color: var(--accentC);
+    color: var(--darkC);
 }
 
 /* Navbar */
